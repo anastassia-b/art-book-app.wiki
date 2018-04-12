@@ -13,8 +13,13 @@
   * Sign In/ Sign Up
   * Link to Homepage
 
+![session](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/Session.png)
+
 **HomeContainer**
   * ProjectsIndex
+
+
+![homepage](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/Homepage.png)
 
 **ProjectShowContainer**
   * ProjectItem
@@ -24,14 +29,22 @@
     * CommentsIndex
       * CommentItem
 
+![project](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/ProjectShow.png)
+
 **ProfileShowContainer**
  * User Detail
 
-## Routes
+
+![profile](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/UserProfile.png)
+
+
+## Frontend Routes
 
 |Path   | Component   |
 |-------|-------------|
-| "/" | "SplashContainer" |
-| "/home" | "HomeContainer" |
-| "/projects/id" | "ProjectShow" |
-| "/users/id" | "ProfileShow" |
+| `/` | `SplashContainer` |
+| `/home` | `HomeContainer` |
+| `/projects/id` | `ProjectShow` |
+| `/users/:id` | `ProfileShow` |
+
+
