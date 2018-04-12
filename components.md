@@ -11,7 +11,7 @@
 | `/users/:id` | `ProfileShow` |
 
 
-**SplashContainer**
+### SplashContainer
 
 **SessionFormContainer**
  - Modals:
@@ -24,13 +24,13 @@
 
 ![session](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/Session.png)
 
-**HomeContainer**
+### HomeContainer
   * ProjectsIndex
 
 
 ![homepage](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/Homepage.png)
 
-**ProjectShowContainer**
+### ProjectShowContainer
   * ProjectItem
     * ProjectItemDetails
     * ImagesIndex
@@ -40,9 +40,7 @@
 
 ![project](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/ProjectShow.png)
 
-**ProfileShowContainer**
+### ProfileShowContainer
  * User Detail
 
-
 ![profile](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/UserProfile.png)
-
