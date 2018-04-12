@@ -14,7 +14,7 @@ Welcome to the ArtBook wiki!
 
 ### Documents
 
-+ [Implementation Timeline](mvp-list)
++ [Implementation Timeline](implementation-timeline)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Component Hierarchy](components)
