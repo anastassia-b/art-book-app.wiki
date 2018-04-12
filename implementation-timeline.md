@@ -1,5 +1,3 @@
-# MVP List
-
 ## Implementation Timeline
 
 ### Phase 1: Backend Configuration and Front End User Authentication (2 days)
