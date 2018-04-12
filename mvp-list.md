@@ -14,7 +14,7 @@
 
 **Objective:** Each project has a description and can have many images. Viewing a project opens a modal which displays the full content.
 
-### Phase 4: User Profiles (2 days) (by W9D2 evening)
+### Phase 4: User Profiles (2 days) 
 
 **Objective:** Each user has a profile which showcases their projects.
 
@@ -22,7 +22,7 @@
 
 **Objective:** A user can like projects. This is visible both on the project and on the user's profile.
 
-### Phase 6: Project Comments (1 day) (by W9D4 evening)
+### Phase 6: Project Comments (1 day) 
 
 **Objective:** Users can comment on each others projects.
 
