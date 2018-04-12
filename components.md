@@ -1,6 +1,15 @@
 # Component Hierarchy
 
-## Component Hierarchy
+
+## Frontend Routes
+
+|Path   | Component   |
+|-------|-------------|
+| `/` | `SplashContainer` |
+| `/home` | `HomeContainer` |
+| `/projects/id` | `ProjectShow` |
+| `/users/:id` | `ProfileShow` |
+
 
 **SplashContainer**
 
@@ -36,15 +45,4 @@
 
 
 ![profile](https://github.com/anastassia-b/art-book-app/blob/master/docs/wireframes/UserProfile.png)
-
-
-## Frontend Routes
-
-|Path   | Component   |
-|-------|-------------|
-| `/` | `SplashContainer` |
-| `/home` | `HomeContainer` |
-| `/projects/id` | `ProjectShow` |
-| `/users/:id` | `ProfileShow` |
-
 
